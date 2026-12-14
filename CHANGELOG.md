@@ -6,6 +6,9 @@ All notable changes to this project are documented here. Versions follow
 
 ## [Unreleased]
 
+### Fixed
+- Xbox controllers on classic Bluetooth that XInput has no battery for (045e:02fd) are listed again, with the level `Windows.Gaming.Input` reports. The level has not been compared with the controller’s real charge yet.
+
 ## [2.1.0] - 2026-12-10
 
 ### Added
